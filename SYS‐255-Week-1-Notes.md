@@ -44,7 +44,7 @@ rename the pc to wks01-logan using file explorer, clicking on this pc, propertie
 Adding a local admin (not champuser) -> lusrmgr.msc (brings us to account system settings) -> Users -> Add New User (logan.savage-loc) -> Password Never Expires
 using this documentation (https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?tab=t.0#heading=h.guaw6r7wcr5j)
 
-Configuring IPv4 Networking is as simple as either running the ncpa.cpl command or navigating to the networking and internet subsection network connections in control panel, selecting the connection and properties, and then once more in the Ethernet properties clicking on IPv4 properties, all menus pictured below in order
+[Configuring Static IPv4 addresses](https://www.youtube.com/watch?v=NAvW6Y6GO0M) is as simple as either running the ncpa.cpl command or navigating to the networking and internet subsection network connections in control panel, selecting the connection and properties, and then once more in the Ethernet properties clicking on IPv4 properties, all menus pictured below in order
 <img width="461" height="173" alt="image" src="https://github.com/user-attachments/assets/0b91a71d-44f8-4b1d-98be-00800094a43d" />
 
 <img width="359" height="463" alt="image" src="https://github.com/user-attachments/assets/7bb1c3a4-443a-46e7-baa4-98cace344bf4" />
