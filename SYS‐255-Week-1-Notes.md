@@ -1,6 +1,7 @@
 Build maintain protect defend
 
 This lab was my second encounter with proxmox, the first of which was at the leahy center. The lab itself is the first step to setting up our small enterprise networks on a per student basis, with the goal at the end of the six weeks of labs to be able to recover from zero when our environments are wiped. The lab goals are to become familiar with our environments, configure our own firewalls to separate student LANs from other class participants, and be able to connect to the internet via a configured windows workstation.
+
 Lab Architecture:
 <img width="692" height="532" alt="264481950-b8a79c21-2d2d-419c-aea3-7ce2aaf0a7b4" src="https://github.com/user-attachments/assets/655569dc-d006-40ad-b2c4-f7ba2fc155fe" />
 10.0.5.100 lan, studentx to firewall, firewalls minimum have two connections, filtering the network traffic, green and yellow are different networks so the firewall connects them to talk through it. 10.0.17.1xx is a WAN, firewall connects Lan to something else, this time being a wan 10.0.17.1xx
