@@ -56,3 +56,9 @@ using this documentation (https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKl
 Next is the pfsense configuration in 10.0.5.2, the default passwords of which can be located on the SYS-255 homepage
 
 Once in PF sense change the hostname(fw1-yourfirstname), domain name(yourfirstname.local), Primary DNS (8.8.8.8) in the general information tab, uncheck "Block private networks from entering via WAN" in the WAN config interface tab, and change the default password in the Admin WebGUI password section
+
+Tech Terms:
+em0/em1
+
+pfsense
+
