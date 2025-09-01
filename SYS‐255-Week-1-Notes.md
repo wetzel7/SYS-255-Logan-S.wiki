@@ -58,9 +58,9 @@ Next is the pfsense configuration in 10.0.5.2, the default passwords of which ca
 Once in PF sense change the hostname(fw1-yourfirstname), domain name(yourfirstname.local), Primary DNS (8.8.8.8) in the general information tab, uncheck "Block private networks from entering via WAN" in the WAN config interface tab, and change the default password in the Admin WebGUI password section
 
 Tech Terms and New Steps:
+
 Before this lab and configuring the firewall em0/em1 were two terms I was unfamiliar with. The things in question being em0 and em1 are internal interfaces, more specifically in this case internal interfaces that are connected to Ethernet switches. em0 being the WAN adapter and em1 being the LAN as are the defaults on pfSense [Source](https://supportportal.juniper.net/s/article/MX-Internal-interfaces-em0-and-em1-on-MX240-MX480-MX960-explained) 
 
 pfsense - Before this assigned lab I had never used pfSense or heard of it. Coming directly from the [source](https://www.pfsense.org/about-pfsense/), pfSense is an open source cuztomized firewall distro of FreeBSD specifically designed to be used as a firewall and router able to be fully managed from a web interface. In this lab we interacted with pfSense in the firewall console in a command line interface and also the workstation console with the webGUI, running through the WAN and LAN config in the command line and the default setup guide in the webGUI
 
 DHCP - Dynamic Host Configuration Protocol (DHCP) is a protocol used to automatically configure Internet Protocol Addresses to devices connected to a network. As opposed to manually configuring every communication parameter for every device on a network DHCP allows these devices to connect to a network and have necessary information (IP Addresses, Subnet masks, Default Gateways, and DNS Server Addresses) assigned to them by the DHCP server. [GeeksForGeeks](https://www.geeksforgeeks.org/computer-networks/dynamic-host-configuration-protocol-dhcp/)
-
