@@ -46,6 +46,7 @@ Any sizable environment needs a Domain Name Server (DNS) so that you don't need 
 3. Upon clicking the flag the Active Directory Domain Services Configuration Wizard will pop up
 > * Select Add a new forest, labeling the root domain Logan.local
 > <img width="594" height="430" alt="image" src="https://github.com/user-attachments/assets/bc0bc7e1-d352-44d0-ba4a-31910061e6c8" />
+>
 > * Set the DSRM password to a memorable phrase, continuing with other default settings
 > * The next tab will present with an error "A delegation for this DNS server cannot be created because the authoratative parent zone cannot be found..." The explanation found in the lab source is "Because we gave our environment a .local top level domain(TLD), an error is indicated during installation.  Valid top level domains are domains like .com, .gov, .edu, .net.  Because this is an internal domain, we will leave it as is.  The naming of local domains is the subject of many debates among systems administrators."
 > * Continue to navigate through all of the other tabs leaving them as default until the installation, installing and rebooting the workstation
