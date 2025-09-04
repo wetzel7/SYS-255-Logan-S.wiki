@@ -56,6 +56,49 @@ Any sizable environment needs a Domain Name Server (DNS) so that you don't need 
 
 "After installation and a lengthy reboot, you will find that your ad01 server's network configuration has changed somewhat.  Your DNS server now points to 127.0.0.1 (which is the local loopback adapter for ad01, i.e. it’s pointing back to itself), and DNS queries not handled locally are forwarded to fw01 which will in turn forward to its DNS Server." -Lab Source
 
+1. After a loading period, AD DS, DNS, and File and Storage Services tabs should load in server manager
+
+2. Navigate to the DNS tab, AD01-LOGAN, right click, DNS Manager, ad01-Logan.Logan.local, Reverse Lookup Zones, Right click into "New Zone..." Opening a New Zone Wizard
+> * Doing reverse first as you cannot get a hostname by IP address until we can get a IP address by hostname
+
+3. Default options until Network ID, which is set to 10.0.5.x, next until finished. This creates a reverse primary lookup for all IP addresses in the LAN network
+
+4. Expand the Forward Lookup Zones, clicking Logan.local and right clicking into New Host (A or AAAA)
+><img width="531" height="389" alt="{A095459A-8385-4516-81C4-3031379DDAFB}" src="https://github.com/user-attachments/assets/096ac217-cc4c-4182-b8ab-4d68dfd5c2f6" />
+
+5. Add the fw01 information and check Create associated pointer (PTR) record and Add Host
+><img width="336" height="353" alt="{3848B40D-5C89-4F88-B703-A049E4EE5075}" src="https://github.com/user-attachments/assets/47468794-6fc6-41fc-b10a-7b1e871c8656" />
+
+6. Repeat steps for ad01-logan as well, this time a different menu will pop up as you add new pointer
+><img width="399" height="453" alt="{6576DAEA-BD34-4D6F-82CA-BB505D529AE6}" src="https://github.com/user-attachments/assets/064c1d88-7f8b-409b-bce6-75610501e0b3" />
+>
+
+><img width="551" height="104" alt="{0FC66E17-B54E-4ADE-9DCE-F1763EE1CB92}" src="https://github.com/user-attachments/assets/8d1c6764-0dca-4be2-8d6a-c5dfaab69575" />
+>
+> Above is a reference of what your DNS manager Reverse Lookup Zone menu should look like
+
+#### Creating Named Domain Users on ad01
+
+1. Navigate to the AD DS menu, Right click onto Active Directory Users and Computers
+><img width="512" height="365" alt="{05E35327-BE3F-478F-BBCF-DA2F1CE9D72C}" src="https://github.com/user-attachments/assets/ff32c6dd-3b62-4de2-9f04-e90bb3d6efcb" />
+
+2. Right click Users, New User, opening the New Object - User menu, filling out the menus as shown below
+><img width="434" height="372" alt="{A7EE0DB9-0135-48EB-B68E-2EAC1FA700EB}" src="https://github.com/user-attachments/assets/5937d2a4-8e7d-4a3f-9431-3bebfe7d2e68" />
+><img width="429" height="367" alt="{360C381C-ED30-408F-A20F-5B9CEA263DC6}" src="https://github.com/user-attachments/assets/32fc3fc6-4abd-4e70-a6c2-0c418319f1cd" />
+
+3. Next step is to add to group, new account right clicked into add to a group, the group being Domain Admins
+
+4. Repeat the same steps except neglecting to add to an admin group, resulting in a local user account
+
+#### Preparing wks01 to join Logan.local
+
+1. Navigate through menus to arrive at the IPv4 properties of the Ethernet connection and reassign the DNS server to 10.0.5.5, an IMPORTANT STEP as "Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server. This concept may trip you up in follow on assessments if you neglect this"
+><img width="449" height="541" alt="{C4806269-93E4-4CB5-BFAA-0D89C613699E}" src="https://github.com/user-attachments/assets/a8492537-29ec-40a5-a914-ddd8807069a0" />
+
+2. From control panel, Control Panel, System and Security, System, Change Settings, Change (for name or domain), Click Domain, Write "Logan" and when prompted for an account use logan.savage-adm
+><img width="798" height="593" alt="{6CD4B8CB-FC7F-424B-B024-6CF10D6821E2}" src="https://github.com/user-attachments/assets/40674e57-8607-4af7-af93-0426dbd1423e" />
+
+3. Restart and do Deliverables
 
 ***
 
