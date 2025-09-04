@@ -52,6 +52,10 @@ Any sizable environment needs a Domain Name Server (DNS) so that you don't need 
 > * Continue to navigate through all of the other tabs leaving them as default until the installation, installing and rebooting the workstation
 > * After the reboot, log in as the Domain Administrator, LOGAN\Administrator, as opposed to the local admin
 
+#### DNS and DNS Record
+
+"After installation and a lengthy reboot, you will find that your ad01 server's network configuration has changed somewhat.  Your DNS server now points to 127.0.0.1 (which is the local loopback adapter for ad01, i.e. it’s pointing back to itself), and DNS queries not handled locally are forwarded to fw01 which will in turn forward to its DNS Server." -Lab Source
+
 
 ***
 
