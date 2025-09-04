@@ -40,6 +40,8 @@ Any sizable environment needs a Domain Name Server (DNS) so that you don't need 
 <img width="695" height="244" alt="{E5AA6950-0A9A-460E-999C-BA3C112F588C}" src="https://github.com/user-attachments/assets/053bec1c-8343-4ba3-a99a-a55234caa738" />
 
 
+Reverse DNS before Forward lookup
+
 ### Tech Terms:
 
 DSRM: 
