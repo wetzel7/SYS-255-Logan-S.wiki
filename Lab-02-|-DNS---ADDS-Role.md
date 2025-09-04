@@ -110,6 +110,8 @@ Reverse DNS before Forward lookup
 
 ### Tech Terms:
 
-DSRM: 
+Active Directory: Windows Active Directory is a database and set of services that allows connecting users with the network resources they require to complete their work. Active Directory is used to manage devices, users, domains, and objects in a network, leading organizations to use it for access and identity management utilities.
 
-Forest:
+DSRM: Directory services restore mode is a function on AD DS controllers to take the server offline for emergency maintenance related to the AD. 
+
+Forest: A Forest in relation to an active directory is the top most container/organizer of the configuration, containing the domains, users, computers, and group policies.
