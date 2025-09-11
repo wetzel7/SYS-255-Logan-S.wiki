@@ -10,4 +10,18 @@ It is very rare that you will find an enterprise that is either fully Windows, M
 
 1. Configure/plug in the network adapter to the LAN logan.local
 
-2. Turn on VM and configure according to these specifications using 
+2. Turn on VM and configure according to these specifications using nmtui, a graphical interface for linux distros that allows users to configure network settings, however check the current configuration using ip addr first
+<img width="909" height="235" alt="{CB974022-1E99-4E14-B0F4-FF244DA335A0}" src="https://github.com/user-attachments/assets/e4481e46-5d81-4578-82c1-24003c594df5" />
+
+3. Type nmtui to get the interface, clicking edit a connection, ens18, using arrow keys and spacebar to navigate and change the configration to manual (when launching be sure to sudo)
+<img width="574" height="229" alt="{8EE7BEDA-8A5E-44BE-81B8-C659EB5DC840}" src="https://github.com/user-attachments/assets/4f40c7bd-a5ae-4166-9af3-7362e571fa34" />
+
+4. Use the assigned in class configurations to manually set the connection, as well as setting the system hostname using the same tool as dhcp01-logan
+<img width="569" height="269" alt="{34B4F61F-0E49-4482-AF49-4CCEC5B316C3}" src="https://github.com/user-attachments/assets/2d4ca32d-efb1-4a93-a486-3ddb84e8c6b9" />
+
+5. Once completed, restart the network using sudo systemctl restart NetworkManager, and the new information available should be as listed below
+<img width="829" height="231" alt="{8932A453-D73C-4B80-8EF6-2D90FDED7E7B}" src="https://github.com/user-attachments/assets/f887a4e4-aa29-4dde-830c-e46e13275da1" />
+
+#### Setting up a new user
+
+
