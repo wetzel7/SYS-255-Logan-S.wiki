@@ -24,4 +24,13 @@ It is very rare that you will find an enterprise that is either fully Windows, M
 
 #### Setting up a new user
 
+1. Using sudo useradd -m Logan, then sudo passwd Logan, filling out password prompts, and usermod -aG wheel Logan (to add to sudo user group)
 
+2. Once done, test connectivity by pinging google, your ad, and your fw (deliverable)
+<img width="828" height="462" alt="{2883C1E8-34A4-44DD-838C-05475AA8C60E}" src="https://github.com/user-attachments/assets/68f8f39b-bd02-46ac-9e18-ea4d9e039665" />
+
+3. Add a new host record to your AD through the DNS manager using references from lab 2, making sure to check off a pointer record as well
+
+4. test connectivity using powershell as an administrator, ping -n 1 dhcp01-logan
+
+#### Remote access and Navigating 
