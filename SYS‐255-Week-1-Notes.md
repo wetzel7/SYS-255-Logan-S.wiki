@@ -53,6 +53,7 @@ using this documentation (https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKl
 
 <img width="394" height="451" alt="image" src="https://github.com/user-attachments/assets/f2105c76-e368-4a2a-992b-5fa7525a9c88" />
 
+(WHEN CONFIGURING NEXT TIME DO NOT OCCUPY 10.0.5.3, USING THAT FOR THE DHCP SERVER, USE 10.0.5.100 INSTEAD)
 Next is the pfsense configuration in 10.0.5.2, the default passwords of which can be located on the SYS-255 homepage
 
 Once in PF sense change the hostname(fw1-yourfirstname), domain name(yourfirstname.local), Primary DNS (8.8.8.8) in the general information tab, uncheck "Block private networks from entering via WAN" in the WAN config interface tab, and change the default password in the Admin WebGUI password section
