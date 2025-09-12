@@ -51,3 +51,6 @@ Linux Commands:
 * > sudo -i Allows you to act as the root user for a longer amount of time
 * > exit Logouts of the current user.
 * > whoami Displays current user.
+
+### New Linux Commands:
+
