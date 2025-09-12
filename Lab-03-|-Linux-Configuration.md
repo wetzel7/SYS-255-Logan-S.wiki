@@ -37,20 +37,21 @@ It is very rare that you will find an enterprise that is either fully Windows, M
 
 Linux Commands:
 
-* > pwd Shows the current directory
-* > cd Changes the directory. When using this command, you navigate up to different directories.
-* > cd /home or _cd ~_ Brings you to the home directory
-* > cd .. Brings you to the parent directory relative to where you are in the directory structure.
-* > ls -l Lists information about the files and directories in the current directory.
-* > man hier Displays the manual for the file hierarchies and directories, and their purposes.
-* > man Displays the manual page for a given command (follow man with the name of the command you want to learn more about).
-* > mkdir Makes a new directory.
-* > yum install will install a packet that you tell the PowerShell to install.
-* > sudo Superuser do, elevates permissions of the user as a "one time" thing.
-* > groups Shows the groups that the current user is a member of.
-* > sudo -i Allows you to act as the root user for a longer amount of time
-* > exit Logouts of the current user.
-* > whoami Displays current user.
+* > pwd displays the current directory
+* > cd Changes the directory, When using this command, you navigate up to different directories
+* > cd .. brings you to the parent directory relative to where you are in structure
+* > ls -l lists information about the files and directories in the current directory
+* > man (parameter) displays the manual page for a given command 
+* > mkdir makes a new directory
+* > yum install - installs a packet that you tell PowerShell to install.
+* > sudo - Superuser do, elevates permissions of the user as a "one time" thing.
+* > groups - Shows the groups that the current user is a member of.
+* > sudo -i - allows you to act as root user for a longer time
+* > exit - logouts the current user.
+* > whoami - displays the current user.
 
 ### New Linux Commands:
 
+Mount - serves to attach the filesystem found on some device to the big file tree.
+rmdir - deletes a directory
+mv - move and rename files
