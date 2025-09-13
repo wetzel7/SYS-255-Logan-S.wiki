@@ -51,3 +51,19 @@ used to search for words or files as a pipe used after a command, like a search 
 3. Once completed, restart the network using sudo systemctl restart NetworkManager, and the new information available should be as listed below
 <img width="829" height="231" alt="{8932A453-D73C-4B80-8EF6-2D90FDED7E7B}" src="https://github.com/user-attachments/assets/f887a4e4-aa29-4dde-830c-e46e13275da1" />
 
+#### Shell
+
+A shell is the program that takes commands from keyboard inputs and gives them to the OS to preform. A shell is not the terminal itself but the window that allows you to interact with the shell, the shell itself is a program that can vary in languages, on linux one of them is bash
+
+#### Su, Sudo, and Sudo -i
+
+The sudo command used when you want to run one command as the root user with root user powers, sudo -i gives you more time to execute multiple commands as the root user, and su is a command to switch users while in command line
+
+#### manual command
+
+Man command allows you to say man (parameter) and be able to see the linux manual page related to that command
+
+#### who and whoami
+
+allows you to see who is logged into a given machine at a time
+<img width="351" height="81" alt="{E6A34B46-1475-47AB-B3A0-7E2A2EB807CA}" src="https://github.com/user-attachments/assets/8ee05f12-2064-4038-9b68-80f8ac9f7090" />
