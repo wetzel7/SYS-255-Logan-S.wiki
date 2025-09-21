@@ -42,6 +42,8 @@ An understanding of basic linux linux user, group and file permissions is necess
 
 * rmdir /directory removes directory
 
+* rm -rf /directory forcefully removes directory
+
 * su username switch user
 
 * passwd username changes user's password
@@ -60,4 +62,31 @@ An understanding of basic linux linux user, group and file permissions is necess
 
 * chmod (ugo)(-+)(rwx) file allows to change the permissions of the file for the owner (u), group (g), and others (o). RWX is read, write, execute
 
+### Steps:
 
+1. Create new users, sudo -i and then useradd bob && useradd alice && useradd charlie
+
+2. Change passwords, passwd bob && passwd alice && passwd charlie
+
+3. check directory to make sure they exist, ls /home 
+
+4. ls -ld /home/(user)
+
+<img width="386" height="54" alt="{E1A97714-A4F1-428C-A4F6-337BF9DBBFA6}" src="https://github.com/user-attachments/assets/881fd422-6305-41cb-b9ed-7ba2de942b6c" />
+
+* First (user) is the owner, the second (user) is the group
+* D stands for directory, rwx gives (user) owner full permissions, a second set of three give no permissions to group, and third give no permissions to others, these permissions can be changed
+> ![1_TtAxvfdEhFrFMrItvOqCrg](https://github.com/user-attachments/assets/813776a7-4830-4707-932b-54b94c2ae2b0)
+
+5. groupadd to create the marketing and management groups, groupadd marketing && groupadd management
+> <img width="529" height="19" alt="{A5DE4C22-0598-4EBA-9908-B57F31BCCAC3}" src="https://github.com/user-attachments/assets/14ab6841-df00-4101-8da5-758ad3323549" />
+
+6. usermod -aG to add users to their groups, usermod -aG marketing bob && usermod -aG marketing charlie && usermod -aG management alice
+> <img width="645" height="31" alt="{E46920C6-7570-406D-8CD0-6FA5AEF4F137}" src="https://github.com/user-attachments/assets/c5f804dd-b16e-4c2f-a28f-81275aef5e09" />
+
+7. Use mkdir to create the directories marketing and management, mkdir /marketing && mkdir /management
+
+8. Use ls -l / to check the directories are present
+> <img width="467" height="30" alt="{F547A15F-641B-4F8A-9EA1-446BE81B6FFB}" src="https://github.com/user-attachments/assets/5807ab37-e016-4e22-8bcd-7d66fd6016d7" />
+
+9. chgrp to change the group of the directory for 
