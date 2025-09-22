@@ -94,3 +94,7 @@ An understanding of basic linux linux user, group and file permissions is necess
 10. Marketing permissions, set bob's permissions to be able to modify chown bob:marketing /marketing/newproducts.txt, then set permissions chmod 640 /marketing/newproducts.txt
 
 11. Management group misc, create bobreview.txt using touch /management/bobreview.txt, set ownership to alice using chown alice:management /management/bobreview.txt, then chmod 640 /management/bobreview.txt to set permissions 
+
+#### Other things
+
+Permission codes, (the three digits, 640, 770, 660, etc) each digit works to identify one group, such as the owner group, the group group, and everyone else as a group, going from left to right
