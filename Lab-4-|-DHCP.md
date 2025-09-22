@@ -63,3 +63,6 @@ Deliverable 4. Figure out how to change the default lease time given to dhcp cli
 Deliverable 5. Tech Journal Entry - Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
 
 
+#### Tech Journal Entry
+
+DORA - Discover Offer Request Ack
