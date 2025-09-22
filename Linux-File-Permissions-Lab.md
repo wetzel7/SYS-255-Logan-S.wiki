@@ -89,4 +89,8 @@ An understanding of basic linux linux user, group and file permissions is necess
 8. Use ls -l / to check the directories are present
 > <img width="467" height="30" alt="{F547A15F-641B-4F8A-9EA1-446BE81B6FFB}" src="https://github.com/user-attachments/assets/5807ab37-e016-4e22-8bcd-7d66fd6016d7" />
 
-9. chgrp to change the group of the directory for 
+9. Create the file /marketing/newproducts.txt, then set the group ownership, chown :marketing /marketing/newproducts.txt, then set permissions, chmod 660 /home/marketing/newproducts.txt
+
+10. Marketing permissions, set bob's permissions to be able to modify chown bob:marketing /marketing/newproducts.txt, then set permissions chmod 640 /marketing/newproducts.txt
+
+11. Management group misc, create bobreview.txt using touch /management/bobreview.txt, set ownership to alice using chown alice:management /management/bobreview.txt, then chmod 640 /management/bobreview.txt to set permissions 
