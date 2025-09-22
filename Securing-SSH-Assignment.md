@@ -11,3 +11,12 @@ A security best practice is to disable Remote Access as root. -Lab Source
 2. Change the line "permitrootlogin" and change it to "permitrootlogin no"
 
 3. Save the change and run the following command to restart the service using sudo systemctl restart sshd, and now the server should be protected from SSH root login
+
+**** 
+
+/var/log/btmp versus journalctl -u sshd
+
+/var/log/btmp: keeps a note of all failed login attempts.
+
+journalctl -u sshd command will display all logged entries related to the sshd.service unit, from the earliest available entry to the most recent.
+
