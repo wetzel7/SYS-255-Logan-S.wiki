@@ -66,3 +66,49 @@ Deliverable 5. Tech Journal Entry - Explore 3 other items related to DHCP, and d
 #### Tech Journal Entry
 
 DORA - Discover Offer Request Ack
+
+DHCP is used to get an IP address for a client from the server, using packet exchanges to do so which is referred to as the DORA process and consists of four parts,
+
+* DHCP Discover
+* DHCP Offer
+* DHCP Request
+* DHCP Accept
+
+<img width="185" height="68" alt="{DD5CBA54-A33E-4048-8C93-783895182426}" src="https://github.com/user-attachments/assets/a92aeb1c-541c-44f6-a133-c18368f166e2" />
+
+
+DHCP BOOTP
+
+Can be understood as config protocols for downloading configuration info from a DHCP/BOOTP server. BOOTP is bootstrap protocol, DHCP is Dynamic host configuration protocol. You can access the statistics of the packets for these protocols in wireshark to view the information about what the protocols are doing
+
+<img width="602" height="496" alt="D2" src="https://github.com/user-attachments/assets/b93f9d9f-e12d-4fd7-b7a9-3f43973b9ce6" />
+
+* ACK: This field show the acknowledged requests sent to server.
+* Active Lease Query: These are the requests which are on lease for a limited time period and expires after timeout.
+* Bulk Lease Query: It shows all the requests which are on lease, means IP address has been provided for certain time period in bulk.
+* Decline : This field contains the number of declined requests.
+* Discover : It is sent to discover the nearby configuration device, so to send request for IP address.
+* Force Renew: It is used when a temporary IP address is about to express but the session is still active.
+* Inform : It gives the information about success, failure, timeout time etc.
+* Lease Active: It shows the active requests acknowledged by the server.
+* Lease Query Done: It shows those queries which are completed.
+* Lease Query Status: It shows the status of queries like done, unknown, unassigned etc.
+* Lease Unassigned: All the unassigned queries are reflected in Lease Unassigned.
+* Lease Unknown: All the queries which do not reach to the server are put in the unknown category.
+* Lease Query: It lists all the queries for interacting with DHCP server.
+* NAK: It means Negative Acknowledgement means queries which are not acknowledged.
+* Offer: Offer is a response to the Discover query for providing IP addresses.
+* Release: Once the session is no more needed, then temporary IP addresses are released.
+* Request: It is used for making requests for temporary IP addresses.
+* TLS: It is transport layer security which is used in encrypting data sent over internet.
+
+(https://www.geeksforgeeks.org/ethical-hacking/dhcp-bootp-statistics-in-wireshark/)
+
+DHCP Renewal 
+
+When a DHCP lease is over the client needs to renew the lease, to do this there will be 2 sent packets to get the new IP address, DHCP request and DHCP ACK, 
+
+* DHCP Request - When DHCP requests a new IP address the packet will be largely the same as a regular request packet as the client can just renew its current address so it has no need to be assigned a new one
+* DHCP ACK - A simple acknowledgement of the DHCP request
+
+https://linuxhint.com/explain-dhcp-using-wireshark/
