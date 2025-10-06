@@ -4,6 +4,19 @@
 Setup a Windows Server Core machine to act as a file server.  Use the command line to perform usual local tasks (change the IP, change the server name, etc), And connect to the new server FS01 from AD02 using RSAT and add File Services. -Lab Source
 
 ***
+### Current Specs:
+
+
+    Domain: logan.local
+        Domain Admin: logan.savage-adm
+    ad02-logan
+        10.0.5.6/24
+    dhcp02-logan
+        10.0.5.33/24
+    wks02-logan
+        Client of DHCP
+    fw02-logan
+        10.0.5.2/24
 
 ### Lab Procedure:
 
