@@ -52,3 +52,19 @@ Setup a Windows Server Core machine to act as a file server.  Use the command li
 #### Research and Create a Group Policy to Map the S:\ drive to the
 
 Guides sourced [here](https://woshub.com/map-network-drives-shared-folders-gpo/) and [here](https://activedirectorypro.com/map-network-drives-with-group-policy/)
+
+1. Open the Domain GP Management console (gpmc.msc)
+2. Locate the OU container you wish to link the GPO to (in our case the SYS-255 Users container)
+3. Name the GPO (Sales-Drive)
+> Thus far it should look like this
+>
+> <img width="748" height="533" alt="{E5B4933C-83BA-4606-BA96-EAEA38BE51E8}" src="https://github.com/user-attachments/assets/ee03dcbf-a89a-49ee-9efe-db4c86da45d4" />
+4. Configure the settings for the GPO, User config -> preferences -> windows settings -> drive mappings -> new -> mapped drive
+> <img width="784" height="522" alt="{477273BA-0169-433B-9447-FD99C1C672CC}" src="https://github.com/user-attachments/assets/0302e4a2-f039-4acf-9896-94a2f7e03361" />
+5. Configure the mapping properties, shown below (both the general and common tab/targeting editor)
+> <img width="399" height="460" alt="{0851D38C-4BBE-442F-90A9-202EAC393E00}" src="https://github.com/user-attachments/assets/95da3267-de57-4dab-ac8b-3d5aeff72aa9" />
+>
+> <img width="597" height="414" alt="{0347D410-D7A4-40AA-BBFF-75950F774C9D}" src="https://github.com/user-attachments/assets/059ad579-62dc-465e-9b71-64ecc593579a" />
+
+6. After adding sales users group and the workstation to the targeting tab, gpupdate in command prompt to update the policy and restart the workstation VM
+7. Should show up as a network location
