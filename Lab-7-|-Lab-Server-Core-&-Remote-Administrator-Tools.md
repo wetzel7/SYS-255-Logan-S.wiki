@@ -48,3 +48,7 @@ Setup a Windows Server Core machine to act as a file server.  Use the command li
 > <img width="549" height="157" alt="{8CF05BD6-6962-4AE3-ADAD-DFEE20AE5982}" src="https://github.com/user-attachments/assets/a32f9ea1-70e4-4eb6-b2ca-63a136264022" />
 6. Remove permissions for everyone and add Sales-User group to the permission entries with full control access
 7. Check Alice and Bob's access to the share
+
+#### Research and Create a Group Policy to Map the S:\ drive to the
+
+Guides sourced [here](https://woshub.com/map-network-drives-shared-folders-gpo/) and [here](https://activedirectorypro.com/map-network-drives-with-group-policy/)
