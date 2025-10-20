@@ -45,3 +45,4 @@ Alice wants the DHCP deployed now on the Windows Member Server, and it needs to 
 <img width="852" height="594" alt="{1C61A6FF-44EE-4119-889E-63006D469CAA}" src="https://github.com/user-attachments/assets/3de869f6-88d2-4d60-9eeb-a9c1f882f1e5" />
 
 2. Provide a screenshot of DHCP leases that include wks-assessment.
+<img width="669" height="378" alt="{A64A53D1-96F5-4406-AB39-36413BB22407}" src="https://github.com/user-attachments/assets/2d3024d6-835b-4266-9de8-53fe4bba1f5c" />
