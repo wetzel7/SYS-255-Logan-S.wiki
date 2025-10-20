@@ -89,6 +89,7 @@ Redhat based Linux servers often ship with SSH turned on.  This combined with a 
 ```
 
 # You can either use & modify the script shown below, or develop your own. Provide a screenshot showing both the PHP code and how it is rendered similar to the screenshot below. Make sure you access this site by hostname.
+
 <?php
 
 echo "HELLO SYS255</br>";
@@ -97,4 +98,12 @@ for($x=1; $x <= 10; $x++)
      echo "X is now: $x</br>";
 }
 ?>
+
 ```
+
+#### Linux Domain Join
+
+We are currently administering systems using multiple credential stores.  Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local accounts and centralized AD domain accounts.  We are going to leverage Windows ADDS to consolidate our future Linux accounts.
+
+1. Install Realmd using dnf install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
+2. 
