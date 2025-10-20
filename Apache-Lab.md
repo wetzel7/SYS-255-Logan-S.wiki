@@ -52,6 +52,49 @@ Redhat based Linux servers often ship with SSH turned on.  This combined with a 
 
 #### Deliverable 1
 
-<img width="669" height="116" alt="{7D541BFD-B70D-4EC4-A443-BE75F69EE2C3}" src="https://github.com/user-attachments/assets/3347ee1b-79e8-467c-932d-ecaa0cd732d3" />
+<img width="748" height="343" alt="{FE730F2E-ADCE-45F4-93EC-DCC42DE41B62}" src="https://github.com/user-attachments/assets/74ca8c5d-978b-448f-9a33-cc8367379afe" />
 
+#### Installing Apache (HTTPD)
 
+1. Add ports 80 and 443 to the firewall using sudo firewall-cmd --permanent --add-port=80/tcp --add-port=443/tcp
+2. Reload firewall config and verify the firewall is open using sudo firewall-cmd --reload && sudo firewall-cmd --query-port=80/tcp --query-port=443/tcp (should warrant a "yes")(if an error is encountered check apache error logs using sudo journalctl -u httpd)
+3. Enable the HTTP Daemon to start on boot, start the apache service, and check the status using sudo systemsctl enable httpd && sudo systemctl start httpd && sudo systemsctl status httpd | grep -i "active"
+
+#### Deliverable 2
+
+<img width="771" height="420" alt="{30BC0707-1515-4D80-9D38-BF3BB0E2F49A}" src="https://github.com/user-attachments/assets/3501f6a4-7bba-41d1-8be7-d038d7d74857" />
+
+#### Deliverable 3
+
+<img width="749" height="581" alt="{7DF2B533-998D-4C9A-B9FD-285B60190FF9}" src="https://github.com/user-attachments/assets/349ab1ed-edee-41e6-be8f-3751830b3518" />
+
+#### Web Page
+
+1. Remove the default landing page by navigating to /etc/httpd/conf.d/welcome.conf and commenting out all the lines
+2. Create a new default landing page by vi /etc/www/html/index.html and creating a html page
+
+#### Deliverable 4
+
+<img width="734" height="297" alt="{3B93BF0E-8411-4CCF-927E-53ECAB619339}" src="https://github.com/user-attachments/assets/4f17409d-2239-48d6-9bdb-ec84fe468b3b" />
+
+#### PHP 
+
+> Static content is useful, but today's web applications are powered by dynamic data and rendered via scripting languages such as [PHP](https://en.wikipedia.org/wiki/PHP).  You will need to restart httpd after installing PHP.
+
+1. Install PHP using dnf install -y php
+2. Restart httpd/check status post restart
+3. Cd /var/www/html into the directory
+4. edit vi /var/www/html/index/php and work with the file
+
+```
+
+# You can either use & modify the script shown below, or develop your own. Provide a screenshot showing both the PHP code and how it is rendered similar to the screenshot below. Make sure you access this site by hostname.
+<?php
+
+echo "HELLO SYS255</br>";
+for($x=1; $x <= 10; $x++)
+{
+     echo "X is now: $x</br>";
+}
+?>
+```
