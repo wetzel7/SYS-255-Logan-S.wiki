@@ -106,4 +106,4 @@ for($x=1; $x <= 10; $x++)
 We are currently administering systems using multiple credential stores.  Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local accounts and centralized AD domain accounts.  We are going to leverage Windows ADDS to consolidate our future Linux accounts.
 
 1. Install Realmd using dnf install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
-2. 
+2. realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
