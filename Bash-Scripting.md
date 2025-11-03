@@ -39,3 +39,4 @@ The hidden files .bash_profile and .bashrc are the user specific configuration f
 Unlike Windows, Linux hidden files are those files that have a leading period (".").  To see these files, enter ls -la
 
 <img width="547" height="218" alt="image" src="https://github.com/user-attachments/assets/b73666b6-3536-4d81-92c1-04e764089ffe" />
+
