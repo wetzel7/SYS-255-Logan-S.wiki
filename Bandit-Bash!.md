@@ -12,6 +12,23 @@ Level 0-5
 
 2. 
 
+In Unix-like systems (like Linux), a leading dash (-) is conventionally used to indicate command-line options or flags. Many commands, such as cat, interpret a standalone dash as a special instruction, usually meaning to read from standard input (STDIN) rather than a file. 
+Therefore, simply trying to read the file with a command like cat - will not work as intended; the system will wait for the user to type input on the screen instead of displaying the file's contents.
+
+<img width="339" height="67" alt="image" src="https://github.com/user-attachments/assets/35229a10-9e1a-42e0-8c9b-5f62deb9bc63" />
+
+3. 
+
+
+
+Spaces are problematic in filenames because they're part of bash's default IFS (Internal Field Separator), which is used to separate tokens in a command line. That means that by default, when you use command an argument with spaces, the command will receive 4 arguments rather than 1 containing spaces.
+
+It can be overcome by using \ before spaces or "" around the entire string
+
+https://stackoverflow.com/questions/38572630/bash-function-for-escaping-spaces-in-filenames-before-opening-them
+
+<img width="524" height="98" alt="image" src="https://github.com/user-attachments/assets/628b3717-7e5a-484a-8598-f96acec89daf" />
+
 Level 6-10
 
 Level 11-15
