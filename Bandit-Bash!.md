@@ -45,6 +45,29 @@ Using the file command combined with the flag ./-file* to see the type of file/c
 
 Level 6-10
 
+6. 
+
+learn how to find a targeted file given a set of properties, by using the find command.
+
+The password for the next level is stored in a file somewhere under the inhere directory and has all of the following properties: 
+
+human-readable
+
+1033 bytes in size
+
+not executable
+
+Command: find -type f -readable ! -executable -size 1033c
+
+Alternative: find -size 1033c (go straight for the most distinguishing property out of all the ones listed; this works in this context only because there was only 1 file which was 1033 bytes in size)
+
+Note: suffix 'c' is found after 1033 to specify the units to be bytes. The command will not work if no units were stated.
+
+Note: optional to include a '.' (dot) after the find command and before specifying the type, to indicate that all directories and files are being searched.
+
+<img width="742" height="521" alt="image" src="https://github.com/user-attachments/assets/f09e10da-2ce6-4d60-bfd7-7c34c78fb972" />
+
+
 Level 11-15
 
 Level 16-20
