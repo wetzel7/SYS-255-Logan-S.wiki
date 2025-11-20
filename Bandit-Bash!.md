@@ -101,7 +101,28 @@ The password for the next level is stored in the file data.txt and is the only l
 
 <img width="437" height="167" alt="image" src="https://github.com/user-attachments/assets/fecb2413-9681-45f8-9d7e-c5a41e6afbb5" />
 
+10. 
+
+learn how to search for strings within a file that does not contain only ASCII characters, by using the strings and grep command.
+The password for the next level is stored in the file data.txt in one of the few human-readable strings, beginning with several ‘=’ characters.
+
+<img width="354" height="180" alt="image" src="https://github.com/user-attachments/assets/7d815ac5-dc7d-4aa7-9ad2-35f5552ab86d" />
 
 Level 11-15
+
+11. 
+
+base64 encoded, use base64 -d data.txt
+
+-d is a flag used to tell base64 command to decode
+
+<img width="450" height="117" alt="image" src="https://github.com/user-attachments/assets/e434ce58-61e9-4d71-81f1-2a98f5f0c496" />
+
+12. 
+
+decoding rot13 using tr, 
+
+<img width="417" height="117" alt="image" src="https://github.com/user-attachments/assets/6c83761b-8625-4e1d-a059-1b9a3e50ae7f" />
+
 
 Level 16-20
