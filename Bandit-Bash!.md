@@ -67,6 +67,40 @@ Note: optional to include a '.' (dot) after the find command and before specifyi
 
 <img width="742" height="521" alt="image" src="https://github.com/user-attachments/assets/f09e10da-2ce6-4d60-bfd7-7c34c78fb972" />
 
+7.
+
+The password for the next level is stored somewhere on the server and has all of the following properties:
+
+    owned by user bandit7
+    owned by group bandit6
+    33 bytes in size
+
+using the find command again, cd .. twice to navigate to the root folder(pwd should only return /). the command is 
+
+find -user bandit7 -group bandit6 -size 33c
+
+then find the only file not followed by permission denied
+
+8.
+
+The password for the next level is stored in the file data.txt next to the word millionth
+
+using grep "millionth" data.txt showed me the line containing the password
+
+<img width="370" height="91" alt="image" src="https://github.com/user-attachments/assets/e3b61710-80f3-4bbb-add0-a7be3f89af01" />
+
+9.
+
+learn how to search within a file given a set of criteria, by using the sort and uniq commands, in addition to piping within the terminal.
+The password for the next level is stored in the file data.txt and is the only line of text that occurs only once.
+
+    Command: cat data.txt | sort | uniq -u
+    Note: -u argument indicates to print only the unique lines.
+    File: data.txt
+
+
+<img width="437" height="167" alt="image" src="https://github.com/user-attachments/assets/fecb2413-9681-45f8-9d7e-c5a41e6afbb5" />
+
 
 Level 11-15
 
