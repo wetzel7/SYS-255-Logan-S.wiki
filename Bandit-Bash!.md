@@ -29,6 +29,20 @@ https://stackoverflow.com/questions/38572630/bash-function-for-escaping-spaces-i
 
 <img width="524" height="98" alt="image" src="https://github.com/user-attachments/assets/628b3717-7e5a-484a-8598-f96acec89daf" />
 
+4. 
+
+Key Takeaways: learn how to see all files in a directory, by using the -a (--all) argument to the ls command.
+The password for the next level is stored in a hidden file in the inhere directory.
+
+<img width="671" height="249" alt="image" src="https://github.com/user-attachments/assets/71619eab-e966-48ba-8df8-175af53a473f" />
+
+5. 
+
+Using the file command combined with the flag ./-file* to see the type of file/content in the file in a given directory
+
+<img width="432" height="367" alt="image" src="https://github.com/user-attachments/assets/b3f721d0-18fa-4e8e-a123-a21a662f4c3a" />
+
+
 Level 6-10
 
 Level 11-15
