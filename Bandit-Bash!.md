@@ -154,4 +154,10 @@ Step 11: file data8.tar shows us that the file contains only ASCII text, which i
 
 File: data8.tar
 
+<img width="465" height="58" alt="{1AD3E035-092A-4985-A762-C18C2BB5B77F}" src="https://github.com/user-attachments/assets/54a5f9d2-a52b-4b3a-bb42-57a67a85c9f9" />
+
+FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
+
+14.
+
 Level 16-20
