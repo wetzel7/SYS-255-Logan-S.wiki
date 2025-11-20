@@ -160,4 +160,7 @@ FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
 
 14.
 
+
+https://mayadevbe.me/posts/overthewire/bandit/level14/
+
 Level 16-20
