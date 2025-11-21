@@ -192,5 +192,5 @@ using nmap to scan the supplied ports, we can use nmap -A -p31000-32000 to kick 
 
 it kicks back multiple open ports, however the one we are interested in is port 31790 as it is running ssl/unknown, not just echo
 
-we can connect to this port using openssl s_client -connect localhost:31790, and input the password for the current level to get the next level's password
+we can connect to this port using openssl s_client -connect localhost:31790 -ign_eof, and input the password for the current level to get the next level's password
 
