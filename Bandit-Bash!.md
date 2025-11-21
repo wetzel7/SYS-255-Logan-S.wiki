@@ -178,3 +178,12 @@ once in bandit 14, you can get the bandit 15 password by telnet localhost 30000 
 Level 16-20
 
 16. 
+
+learn how to send data to another host using SSL encryption, using the openssl and s_client commands.
+The password for the next level can be retrieved by submitting the password of the current level to port 30001 on localhost using SSL encryption.
+
+     openssl s_client -connect localhost:30001
+
+<img width="367" height="127" alt="{BA533F81-CE76-4FB3-B317-57B44BC4C368}" src="https://github.com/user-attachments/assets/216bf50e-e455-4d7f-a2af-bad46ae93376" />
+
+17. 
