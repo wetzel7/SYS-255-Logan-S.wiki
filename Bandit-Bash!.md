@@ -166,4 +166,10 @@ using scp to connect to the remote host, you can copy the ssh key to the local m
 
      ssh -i sshkey.private -p 2220 bandit14@bandit.labs.overthewire.org
 
+<img width="447" height="76" alt="{38B39589-9770-45C5-B253-5D18311F9A55}" src="https://github.com/user-attachments/assets/8b524343-d8e6-4d91-b7a2-9b6ae5b6c820" />
+
+
+15. 
+
+
 Level 16-20
