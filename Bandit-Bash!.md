@@ -192,5 +192,55 @@ using nmap to scan the supplied ports, we can use nmap -A -p31000-32000 to kick 
 
 it kicks back multiple open ports, however the one we are interested in is port 31790 as it is running ssl/unknown, not just echo
 
-we can connect to this port using openssl s_client -connect localhost:31790 -ign_eof, and input the password for the current level to get the next level's password
+we can connect to this port using openssl s_client -connect localhost:31790 -ign_eof, and input the password for the current level to get the next level's RSA key
 
+creating an rsa key on the host machine and using it to log in using ssh -i sshkey2.private bandit17@bandit.labs.overthewire.org -p 2220 (have to exit bandit16 because ssh from localhost is disabled to conserve resources
+
+<img width="494" height="57" alt="image" src="https://github.com/user-attachments/assets/c3d3869d-7a87-49ec-a479-2bf60cfa7b0d" />
+
+18. 
+
+learn how to compare the contents of 2 files, using the diff command.
+
+There are 2 files in the homedirectory: passwords.old and passwords.new. The password for the next level is in passwords.new and is the only line that has been changed between passwords.old and passwords.new.
+
+
+The output of the diff command is dependent on the order of the parameters supplied to the command. If passwords.new is the second parameter, the second string that is printed in the output is the password for the next level.
+
+<img width="511" height="145" alt="image" src="https://github.com/user-attachments/assets/1924e3f8-c551-4eaa-b547-0a7319759473" />
+
+
+19. 
+
+x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO
+
+learn how to log in to a server via SSH without running .bash files (e.g. .bashrc and .bash_logout), using the ssh command with a set of parameters.
+
+The password for the next level is stored in a file readme in the home directory. Unfortunately, someone has modified .bashrc to log you out when you log in with SSH.
+
+use another shell instead of the standard one, as the exit system call is likely to have been automated via a script that is local to the shell being used
+
+Command to log in to this level: ssh [bandit18@bandit.labs.overthewire.org](mailto:bandit18@bandit.labs.overthewire.org) -p 2220 -t /bin/sh
+
+Note: -t parameter in the command forces pseudo-terminal allocation. /bin/sh is another kind of Unix shell. Thus, this command runs /bin/sh (not entirely sure if .bash files are executed, and then /bin/sh is executed, or the case where the .bash files are never executed, or some other case), preventing us from being logged out immediately upon a successful login.
+
+Note: Upon successful login, we observe that each line begins with only a '$' symbol without any prefix such as the green-coloured "bandit18@bandit: $" which we would expect. The wall of welcome text by OverTheWire is also missing. These differences are due to .bash files not running because of the customised ssh command with the stated parameters.
+
+Note: In this case, the last 2 lines in .bashrc are responsible for logging the user out immediately upon successful login.
+
+
+cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8
+
+
+20.
+
+use the setuid binary in the homedirectory. Execute it without arguments to find out how to use it. The password for this level can be found in the usual place (/etc/bandit_pass), after you have used the setuid binary.
+
+logging in, we can see using ls there is a file called bandit20-do which is an elf file. 
+
+The password for this level can be found in the usual place (/etc/bandit_pass), after you have used the setuid binary file.
+
+./bandit20-do cat /etc/bandit_pass/bandit20
+
+
+0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO
