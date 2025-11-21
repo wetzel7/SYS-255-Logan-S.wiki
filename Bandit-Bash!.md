@@ -162,6 +162,6 @@ FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
 
 using scp to connect to the remote host, you can copy the ssh key to the local machine
 
-https://mayadevbe.me/posts/overthewire/bandit/level14/
+https://medium.com/@pophacker996/overthewire-bandit-level-0-14-solutions-51dcbddbca93
 
 Level 16-20
