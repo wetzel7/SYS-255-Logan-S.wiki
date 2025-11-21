@@ -176,3 +176,5 @@ once in bandit 14, you can get the bandit 15 password by telnet localhost 30000 
 <img width="416" height="228" alt="{28249697-FBBE-4045-9B2F-6E72462C42DE}" src="https://github.com/user-attachments/assets/4c0aa5e1-dd7a-4276-ae56-8f6c79b72706" />
 
 Level 16-20
+
+16. 
