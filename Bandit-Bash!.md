@@ -187,3 +187,10 @@ The password for the next level can be retrieved by submitting the password of t
 <img width="367" height="127" alt="{BA533F81-CE76-4FB3-B317-57B44BC4C368}" src="https://github.com/user-attachments/assets/216bf50e-e455-4d7f-a2af-bad46ae93376" />
 
 17. 
+
+using nmap to scan the supplied ports, we can use nmap -A -p31000-32000 to kick back the detailed information about the ports. the -A flag to nmap enables OS and version detection, script scanning, and traceroute.
+
+it kicks back multiple open ports, however the one we are interested in is port 31790 as it is running ssl/unknown, not just echo
+
+we can connect to this port using openssl s_client -connect localhost:31790, and input the password for the current level to get the next level's password
+
