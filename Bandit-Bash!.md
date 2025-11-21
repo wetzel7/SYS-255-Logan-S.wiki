@@ -162,6 +162,8 @@ FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
 
 using scp to connect to the remote host, you can copy the ssh key to the local machine
 
-https://medium.com/@pophacker996/overthewire-bandit-level-0-14-solutions-51dcbddbca93
+     scp -P 2220 bandit13@bandit.labs.overthewire.org:sshkey.private .
+
+     ssh -i sshkey.private -p 2220 bandit14@bandit.labs.overthewire.org
 
 Level 16-20
